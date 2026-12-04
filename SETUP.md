@@ -20,7 +20,8 @@ Rules: never delete or overwrite a note I already have. If a step fails, stop an
 6. Starter notes: copy everything inside orka-obsidian-theme/starter/ into the vault, keeping its folders. Skip any file that already exists and tell me which ones you skipped.
 7. Ask what name I want at the top of my home page, and put it in place of "Home" in the first heading of Home.md.
 8. Daily notes: if <vault>/.obsidian/daily-notes.json is missing, create it as {"folder": "10 Today", "format": "YYYY/MM/YYYY-MM-DD", "template": "_Tools/Templates/Daily"}. If it exists, leave it and tell me.
-9. Finish by telling me to: open the vault in Obsidian (or close and reopen it); choose "Trust author and enable plugins" if asked, or turn on Settings → Community plugins; open the note called Home; press Start today.
+9. A clean look: in <vault>/.obsidian/app.json, set "showInlineTitle": false, "propertiesInDocument": "hidden" and "defaultViewMode": "preview", but only the ones that aren't already set, and keep everything else. Create the file if it is missing.
+10. Finish by telling me to: open the vault in Obsidian (or close and reopen it); choose "Trust author and enable plugins" if asked, or turn on Settings → Community plugins; open the note called Home; press Start today.
 ```
 
 Nothing here needs an account, a payment or a key. Everything it downloads is in the two repos above and Dataview's.

@@ -88,7 +88,8 @@ Without ORKA Helper, task marks still show; you type `[/]`, `[-]` and so on your
 2. **Plugins.** Settings → Community plugins → Browse: ORKA Helper and Dataview.
 3. **Starter notes.** Copy what's inside [`starter/`](starter) into your vault: Home, Deck, a daily template, a Field Guide.
 4. **Daily notes.** Settings → Daily notes: folder `10 Today`, format `YYYY/MM/YYYY-MM-DD`, template `_Tools/Templates/Daily`.
-5. Open **Home**, put your name in its first heading, press **Start today**.
+5. **A clean look.** Settings → Editor: default view Reading; Properties in document Hidden. Settings → Appearance: Show inline title off.
+6. Open **Home**, put your name in its first heading, press **Start today**.
 
 </details>
 
