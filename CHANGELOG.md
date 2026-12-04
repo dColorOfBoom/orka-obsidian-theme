@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.6 (December 2026)
+- Phone and iPad: no black bars or flicker when pulling past the top; the iPad card starts below the status bar; nothing pushes a phone page wider than the screen (tables scroll inside themselves); the calendar fits a narrow pane.
+- Standing policy in editing mode keeps its label tab inside the box.
+- Styles for ORKA Helper 1.4.0: the ORKA pane, Jump to and the to-do popover.
+
 ## 1.3.5 (December 2026)
 - Menu rules now name only the starter's own folders.
 - Shorter words up top.

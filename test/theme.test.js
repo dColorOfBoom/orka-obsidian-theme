@@ -31,3 +31,18 @@ test('Start today turns coral on hover only with a real pointer (no sticky coral
     assert.equal(enclosingMedia(rule.index), '@media (hover: hover) and (pointer: fine)');
   }
 });
+
+test('every brace closes: the stylesheet parses to the end (comments and strings aside)', () => {
+  const bare = css.replace(/\/\*[\s\S]*?\*\//g, '').replace(/"(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'/g, '""');
+  let depth = 0;
+  for (const ch of bare) {
+    if (ch === '{') depth += 1;
+    if (ch === '}') { depth -= 1; assert.ok(depth >= 0, 'a } with no { before it'); }
+  }
+  assert.equal(depth, 0);
+});
+
+test('phone and iPad: the ORKA pane and the to-do popover are styled (ORKA Helper 1.4)', () => {
+  for (const selector of ['.orka-side-section', '.orka-jump .orka-jump-item', '.orka-pop .orka-pop-action']) assert.ok(css.includes(selector), selector);
+  assert.match(css, /\.orka-cal-grid \{ grid-template-columns: repeat\(7, minmax\(0, 1fr\)\); \}/); // the calendar fits a narrow pane
+});
