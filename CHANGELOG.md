@@ -1,0 +1,27 @@
+# Changelog
+
+## 1.3.5 (December 2026)
+- Menu rules now name only the starter's own folders.
+- Shorter words up top.
+
+## 1.3.4 (December 2026)
+- The mark's dotted bounce is evenly spaced, with one dot where the ball lands.
+- `20 Projects` works as a folder name beside `20 Builds`, and `[!projects]` beside `[!builds]`.
+- Timer styles for ORKA Helper 1.3.0: − and + beside the clock, the 25 / 5 button, round dots, a speaker button.
+- Starter notes and a paste-into-Claude setup prompt (`starter/`, `SETUP.md`).
+- New pictures, all from a demo vault with made-up notes.
+
+## 1.3
+- Background eye on a to-do, overdue dates in red, a Waiting panel.
+- Deep chocolate night. Date chips on Home. Timer and progress panel styles.
+
+## 1.2
+- Reading settings: text size, weight, heading spacing.
+- An opening-paragraph callout in a soft gold wash.
+- Home's desk: Today, Coming up and Deck as panels that scroll.
+
+## 1.1
+- The card layout is on by default.
+
+## 1.0
+- Cards on a warm backdrop, lettered sections, callouts with jobs, task marks, a menu you can scan, newspaper and index pages, graph colours.
