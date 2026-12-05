@@ -3,7 +3,8 @@
   "private": true,
   "description": "Tests for the ORKA Obsidian theme. The theme itself is theme.css; nothing here ships.",
   "scripts": {
-    "test": "node --test test/*.test.js"
+    "test": "node --test test/*.test.js",
+    "same-look": "node test/same-look.js"
   },
   "devDependencies": {
     "playwright": "1.63.0"

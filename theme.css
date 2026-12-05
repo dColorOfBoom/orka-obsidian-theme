@@ -9804,9 +9804,8 @@ body.theme-dark .home .callout[data-callout="desk"] > .callout-content > .callou
   display: flex; flex-wrap: wrap; gap: 18px; padding: 4px 2px 6px; align-items: stretch; box-shadow: none; font-size: 1em;
 }
 .callout[data-callout="cols"] > .callout-content { gap: 12px; }
-.callout:is([data-callout="desk"], [data-callout="cols"]) > .callout-content > .callout { flex: 1 1 210px; margin: 4px 0; min-width: 0; }
+.callout:is([data-callout="desk"], [data-callout="cols"]) > .callout-content > .callout { flex: 1 1 210px; margin: 4px 0; min-width: 0; display: flex; flex-direction: column; }
 .callout:is([data-callout="desk"], [data-callout="cols"]) > .callout-content > :is(p:empty, br) { display: none; }
-.callout:is([data-callout="desk"], [data-callout="cols"]) > .callout-content > .callout { display: flex; flex-direction: column; }
 .callout:is([data-callout="desk"], [data-callout="cols"]) > .callout-content > .callout > .callout-content { flex: 1 1 auto; }
 .markdown-source-view .callout:is([data-callout="desk"], [data-callout="cols"]) > .callout-content { align-items: flex-start; }
 /* The rooms sit quieter */
@@ -9830,14 +9829,13 @@ body.theme-dark .home .callout[data-callout="desk"] > .callout-content > .callou
 .callout[data-callout="dates"] li > .list-bullet { display: none; }
 
 /* ---------- The label tab: a decision or a rule. Blue on Home and the daily note, ink elsewhere. ---------- */
-.callout[data-callout="policy"] { overflow: visible; margin-top: 1.5em; }
+.callout[data-callout="policy"] { position: relative; overflow: visible !important; margin-top: 1.3em; }
 .callout[data-callout="policy"] > .callout-title {
   position: absolute; top: -0.9em; left: 12px;
   padding: 3px 9px 2px; border-radius: 5px;
   background: var(--vl-ink); box-shadow: none;
   font: 700 0.66rem/1.3 var(--vl-font-ui); letter-spacing: 0.08em; text-transform: uppercase;
 }
-.callout[data-callout="policy"] { position: relative; }
 :is(.home, .daily) .callout[data-callout="policy"] > .callout-title { background: var(--vl-blue); }
 .callout[data-callout="policy"] > .callout-title .callout-title-inner { color: var(--vl-on-mark); font-weight: 700; }
 .callout[data-callout="policy"] > .callout-title :is(.callout-icon, .callout-fold) { display: none; }
@@ -9962,10 +9960,9 @@ body.is-mobile .callout.is-collapsed > .callout-title { padding-block: 7px; }
 
 /* Buttons drawn by ORKA Helper (```orka-buttons): small pills in a row */
 .orka-buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0.2em 0 0.4em; }
-.home .orka-buttons { justify-content: flex-end; }
+.home .orka-buttons { justify-content: flex-end; margin: 0; }
 /* The inbox box: wide, with an Enter arrow at its right end that stays while you type (and sends on click) */
 /* Home: the inbox row sits close to the desk below it, so the standing policy still shows on first look */
-.home .orka-buttons { margin: 0; }
 .home .markdown-preview-sizer > div:has(> .block-language-orka-buttons) { padding-bottom: 0; margin-bottom: 0; }
 .home .markdown-preview-sizer > div:has(> .block-language-orka-buttons) + div:has(> .callout[data-callout="desk"]) { padding-top: 4px; } /* room for the panels' outline ring */
 .home .callout[data-callout="desk"] { margin-top: 0.5em; } /* the same breathing room as under the desk, above Looking ahead */
@@ -9987,8 +9984,8 @@ body.is-mobile .callout.is-collapsed > .callout-title { padding-block: 7px; }
 .orka-buttons .orka-button {
   font: 650 0.8rem/1 var(--vl-font-ui); padding: 7px 14px; border-radius: 999px; cursor: pointer;
   color: var(--vl-ink); background: var(--vl-panel); border: 1px solid var(--vl-hair); box-shadow: none;
+  transition: background-color 150ms ease-out, color 150ms ease-out, border-color 150ms ease-out;
 }
-.orka-buttons .orka-button { transition: background-color 150ms ease-out, color 150ms ease-out, border-color 150ms ease-out; }
 /* Start today comes alive under the pointer: it fills with Today's coral, quickly but not abruptly.
    Flat like the rest of Home: no lift, no shadow. Only with a real pointer: a tap on the phone
    would otherwise leave the button coral until the next tap elsewhere. */
@@ -10046,7 +10043,6 @@ body.is-phone .home .callout[data-callout="jump"] { margin-bottom: 0.4em; }
 .home .callout[data-callout="dates"] li.task-list-item:nth-child(-n+2) strong:first-of-type { color: var(--vl-coral-ink); border-color: var(--vl-coral-ink); }
 
 /* A label tab or a ring is never cut off by the block that holds it */
-.callout[data-callout="policy"] { overflow: visible !important; margin-top: 1.3em; }
 .markdown-preview-sizer > div:has(> .callout:is([data-callout="policy"], [data-callout="today"], [data-callout="deck"], [data-callout="dates"], [data-callout="waiting"], [data-callout="desk"])) { overflow: visible !important; padding-top: 6px; }
 .markdown-rendered .el-h2:has(> h2[data-heading="Today"]):has(+ .el-ul .task-list-item) { overflow: visible !important; padding-top: 6px; }
 
@@ -10572,8 +10568,8 @@ body:not(.vl-head-four):not(.vl-head-gold) .markdown-reading-view > .markdown-re
 /* ======================= ORKA layer: vl-4-tasks.css ======================= */
 /* vl-4-tasks.css · Vault Look, file 5 of 8
    Task marks: circles. Done fills green with a tick; - [/] is half gold; - [-] is struck; - [>] moved;
-   - [!] coral; - [?] a question. The Dots link at the end of a to-do and any date chip line up in
-   one column at the right, the date first, then the dot.
+   - [!] coral; - [?] a question. The Background eye at the end of a to-do and any date chip line up in
+   one column at the right, the date first, then the eye.
    The daily note's Today section is drawn as Home's Today panel. */
 
 /* ---------- The circle ---------- */
@@ -10639,28 +10635,23 @@ body [data-task="?"] > input.task-list-item-checkbox:is(:checked, :not(:checked)
 }
 [data-task="-"].task-list-item, .HyperMD-task-line[data-task="-"] { color: var(--vl-faint); text-decoration: line-through; }
 
-/* ---------- The dot and the date, in one column at the right (reading view) ----------
-   The dot is the link at the very end of a to-do that points to a block (Dots#^…, or any #^ link).
+/* ---------- The eye and the date, in one column at the right (reading view) ----------
+   The eye is the Background link at the very end of a to-do. Its top is in rem: the eye's own font size is 0.
    A date written as a Dataview field, (due:: Tue 12/1), becomes a chip and sits just before it. */
-.markdown-rendered li.task-list-item:has(> a.internal-link[data-href*="#^"]:nth-last-child(1 of :not(ul, ol))),
+.markdown-rendered li.task-list-item:has(> a.internal-link[data-href^="Background#^"]:nth-last-child(1 of :not(ul, ol))),
 .markdown-rendered li.task-list-item:has(> .dataview.inline-field),
-.gazette.markdown-rendered li:has(> a.internal-link[data-href*="#^"]:nth-last-child(1 of :not(ul, ol))),
-.callout[data-callout="dates"] li:has(> a.internal-link[data-href*="#^"]:nth-last-child(1 of :not(ul, ol))) {
+.gazette.markdown-rendered li:has(> a.internal-link[data-href^="Background#^"]:nth-last-child(1 of :not(ul, ol))),
+.callout[data-callout="dates"] li:has(> a.internal-link[data-href^="Background#^"]:nth-last-child(1 of :not(ul, ol))) {
   position: relative;
   padding-inline-end: 1.7em;
 }
-.callout[data-callout="dates"] li > a.internal-link[data-href*="#^"]:nth-last-child(1 of :not(ul, ol)) { top: 0.45em !important; }
-:is(.markdown-rendered li.task-list-item, .gazette.markdown-rendered li, .callout[data-callout="dates"] li):has(> a.internal-link[data-href*="#^"]:nth-last-child(1 of :not(ul, ol))) > a.internal-link[data-href*="#^"]:nth-last-child(1 of :not(ul, ol)) {
-  position: absolute; right: 0; top: 0.15em;
-  width: 1.2em; text-align: center;
-  text-decoration: none; font-size: 0.72em;
+:is(.markdown-rendered li.task-list-item, .gazette.markdown-rendered li, .callout[data-callout="dates"] li) > a.internal-link[data-href^="Background#^"]:nth-last-child(1 of :not(ul, ol)) {
+  position: absolute; right: 0; top: 0.35rem;
 }
 .markdown-rendered li.task-list-item > .dataview.inline-field {
   float: right; margin-inline-start: 0.6em; position: relative; z-index: 1;
 }
-.markdown-rendered li.task-list-item:is([data-task="x"], [data-task="X"]) > a.internal-link[data-href*="#^"]:nth-last-child(1 of :not(ul, ol)) { opacity: 0.55; }
-/* The eye in that right column: its top in px too (em is 0 for it), level with the first line. */
-:is(.markdown-rendered li.task-list-item, .gazette.markdown-rendered li, .callout[data-callout="dates"] li) > a.internal-link[data-href^="Background#^"]:nth-last-child(1 of :not(ul, ol)) { top: 0.35rem !important; right: 2px; }
+.markdown-rendered li.task-list-item:is([data-task="x"], [data-task="X"]) > a.internal-link[data-href^="Background#^"]:nth-last-child(1 of :not(ul, ol)) { opacity: 0.55; }
 
 /* ---------- Date chips ---------- */
 .dataview.inline-field { font-family: var(--vl-font-ui); }
@@ -10707,15 +10698,11 @@ body.theme-dark .markdown-rendered .el-h2:has(> h2[data-heading="Today"]):has(+ 
 /* On a phone or tablet the boxes are big enough to hit */
 body.is-mobile input.task-list-item-checkbox { width: 22px; height: 22px; vertical-align: -5px; }
 
-/* An old dot (a link to a line in the Dots note) is small wherever it shows, Dataview lists included */
-a.internal-link[data-href^="Dots#^"] { font-size: 0.55em !important; text-decoration: none; vertical-align: 0.25em; }
-
 /* The background eye (a link to a line in the Background note): a small line-drawn eye in the muted text colour.
-   The 👁 behind it is hidden, so without the theme (phone, other themes) the plain emoji still shows. */
+   The 👁 behind it is hidden, so without the theme (phone, other themes) the plain emoji still shows.
+   Sizes in px: its font size is 0, so anything in em would be 0. */
 a.internal-link[data-href^="Background#^"] {
-  /* Sizes in px and !important: the right-column rule for a to-do's last block link sizes it in em, and with
-     font-size 0 that made the eye 0 wide in reading view (Home's Dataview lists escaped it). */
-  display: inline-block; width: 13px !important; height: 13px !important; margin-left: 4px; vertical-align: -1px;
+  display: inline-block; width: 13px; height: 13px; margin-left: 4px; vertical-align: -1px;
   font-size: 0 !important; color: transparent !important; text-decoration: none !important; overflow: hidden;
   background-color: var(--text-muted);
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E") center / contain no-repeat;

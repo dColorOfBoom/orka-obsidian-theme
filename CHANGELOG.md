@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.8 (December 2026)
+- Old coloured-dot rules removed; the eye now has the to-do's right column to itself. No visible change.
+- A few duplicate rules merged (the policy callout, Home's buttons, the desk panels). No visible change.
+
 ## 1.3.7 (December 2026)
 - The Background eye shows again in reading view inside notes.
 

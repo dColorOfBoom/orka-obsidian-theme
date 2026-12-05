@@ -36,12 +36,12 @@ function pageHtml(name, meta, scheme, device) {
 </head><body class="${bodyClassFor(meta.bodyClass, scheme, device)}" style="${meta.bodyStyle}">${markup}</body></html>`;
 }
 
-/** Serve the stylesheets from memory for every page in this browser context. */
-async function serveStyles(context, obsidianVersion) {
+/** Serve the stylesheets from memory for every page in this browser context. themeCss defaults to the working copy. */
+async function serveStyles(context, obsidianVersion, themeCss = fs.readFileSync(path.join(ROOT, 'theme.css'), 'utf8')) {
   const files = {
     '/app.css': obsidianAppCss(obsidianVersion),
     '/dataview.css': fs.readFileSync(path.join(ROOT, 'test', 'vendor', 'dataview.css'), 'utf8'),
-    '/theme.css': fs.readFileSync(path.join(ROOT, 'theme.css'), 'utf8'),
+    '/theme.css': themeCss,
   };
   await context.route(`${ORIGIN}/**`, (route) => {
     const body = files[new URL(route.request().url()).pathname];
@@ -64,6 +64,11 @@ async function openFixture(context, name, scheme, device) {
     });
   }
   await page.evaluate(() => document.fonts.ready);
+  // Let entrance animations and transitions finish, so every run measures the same resting page.
+  await page.evaluate(() => Promise.race([
+    Promise.all(document.getAnimations().filter((a) => a.effect?.getTiming().iterations !== Infinity).map((a) => a.finished.catch(() => {}))),
+    new Promise((resolve) => setTimeout(resolve, 5000)),
+  ]));
   return page;
 }
 

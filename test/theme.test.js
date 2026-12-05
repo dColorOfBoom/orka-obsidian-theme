@@ -47,9 +47,10 @@ test('phone and iPad: the ORKA pane and the to-do popover are styled (ORKA Helpe
   assert.match(css, /\.orka-cal-grid \{ grid-template-columns: repeat\(7, minmax\(0, 1fr\)\); \}/); // the calendar fits a narrow pane
 });
 
-test('the Background eye keeps its size wherever it sits (a 0 font-size made em sizes collapse to nothing)', () => {
+test('the coloured-dot rules are gone: nothing sizes a to-do\'s last block link in em any more (it collapsed the eye in 1.3.7)', () => {
+  assert.doesNotMatch(css, /data-href\*="#\^"/);
+  assert.doesNotMatch(css, /data-href\^="Dots#\^"/);
   const eye = css.match(/a\.internal-link\[data-href\^="Background#\^"\] \{[^}]*\}/)[0];
-  assert.match(eye, /width: 13px !important/);
-  assert.match(eye, /height: 13px !important/);
-  assert.match(css, /> a\.internal-link\[data-href\^="Background#\^"\]:nth-last-child\(1 of :not\(ul, ol\)\) \{ top: 0\.35rem !important/);
-});
+  assert.match(eye, /width: 13px;/);
+  assert.match(eye, /height: 13px;/);
+}); // The eye's drawn size is checked in render.test.js.
