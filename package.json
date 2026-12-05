@@ -1,0 +1,11 @@
+{
+  "name": "orka-obsidian-theme",
+  "private": true,
+  "description": "Tests for the ORKA Obsidian theme. The theme itself is theme.css; nothing here ships.",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}

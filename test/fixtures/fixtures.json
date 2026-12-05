@@ -1,0 +1,2063 @@
+{
+  "callouts-editing": {
+    "captured": "2026-12-05",
+    "obsidian": "1.15.1",
+    "mode": "source",
+    "htmlStyle": "font-size: calc(15px * var(--preferred-text-scale, 1));",
+    "bodyClass": "theme-light mod-windows is-frameless is-maximized obsidian-app styled-scrollbars is-floating-nav auto-full-screen show-ribbon show-view-header folder-notes-plugin hide-folder-note folder-note-underline folder-note-underline-path fn-whitespace-stop-collapsing fn-ignore-attachment-folder version-1-7-2 css-settings-manager new-tab-btn-default new-tab-image-default canvas-card-menu-center theme-light-background-default mod-left-split-background-primary-light mod-right-split-background-primary-light mod-root-split-background-primary-light background-underlying-default-light activated-file-default-light theme-dark-background-default mod-left-split-background-primary-dark mod-right-split-background-primary-dark mod-root-split-background-primary-dark background-underlying-default-dark activated-file-default-dark inline-title-color-default h1-color-default h2-color-default h3-color-default h4-color-default h5-color-default h6-color-default table-width-default codeblock-style-customize callout-style-customize DB-table-bg-color-default Projects-bg-color-default vl-ground-dotted vl-tight-headings vl-head-letters vl-sec-eight vl-menu-same vl-glow-soft is-focused",
+    "bodyStyle": "--zoom-factor: 1; --accent-h: 151; --accent-s: 68%; --accent-l: 66%; --text-on-accent: var(--text-on-accent-inverted); --font-text-size: 15px; --indent-size: 4;",
+    "styleSettings": "body.css-settings-manager { --vl-text-px: 15px; --file-line-width: 700px; } body.theme-light.css-settings-manager { } body.theme-dark.css-settings-manager { }",
+    "live": {
+      "eyes": [],
+      "checkboxes": [
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        }
+      ],
+      "viewWidth": 773
+    }
+  },
+  "callouts-reading": {
+    "captured": "2026-12-05",
+    "obsidian": "1.15.1",
+    "mode": "preview",
+    "htmlStyle": "font-size: calc(15px * var(--preferred-text-scale, 1));",
+    "bodyClass": "theme-light mod-windows is-frameless is-maximized obsidian-app styled-scrollbars is-floating-nav auto-full-screen show-ribbon show-view-header folder-notes-plugin hide-folder-note folder-note-underline folder-note-underline-path fn-whitespace-stop-collapsing fn-ignore-attachment-folder version-1-7-2 css-settings-manager new-tab-btn-default new-tab-image-default canvas-card-menu-center theme-light-background-default mod-left-split-background-primary-light mod-right-split-background-primary-light mod-root-split-background-primary-light background-underlying-default-light activated-file-default-light theme-dark-background-default mod-left-split-background-primary-dark mod-right-split-background-primary-dark mod-root-split-background-primary-dark background-underlying-default-dark activated-file-default-dark inline-title-color-default h1-color-default h2-color-default h3-color-default h4-color-default h5-color-default h6-color-default table-width-default codeblock-style-customize callout-style-customize DB-table-bg-color-default Projects-bg-color-default vl-ground-dotted vl-tight-headings vl-head-letters vl-sec-eight vl-menu-same vl-glow-soft is-focused",
+    "bodyStyle": "--zoom-factor: 1; --accent-h: 151; --accent-s: 68%; --accent-l: 66%; --text-on-accent: var(--text-on-accent-inverted); --font-text-size: 15px; --indent-size: 4;",
+    "styleSettings": "body.css-settings-manager { --vl-text-px: 15px; --file-line-width: 700px; } body.theme-light.css-settings-manager { } body.theme-dark.css-settings-manager { }",
+    "live": {
+      "eyes": [],
+      "checkboxes": [
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        }
+      ],
+      "viewWidth": 773
+    }
+  },
+  "daily-editing": {
+    "captured": "2026-12-05",
+    "obsidian": "1.15.1",
+    "mode": "source",
+    "htmlStyle": "font-size: calc(15px * var(--preferred-text-scale, 1));",
+    "bodyClass": "theme-light mod-windows is-frameless is-maximized obsidian-app styled-scrollbars is-floating-nav auto-full-screen show-ribbon show-view-header folder-notes-plugin hide-folder-note folder-note-underline folder-note-underline-path fn-whitespace-stop-collapsing fn-ignore-attachment-folder version-1-7-2 css-settings-manager new-tab-btn-default new-tab-image-default canvas-card-menu-center theme-light-background-default mod-left-split-background-primary-light mod-right-split-background-primary-light mod-root-split-background-primary-light background-underlying-default-light activated-file-default-light theme-dark-background-default mod-left-split-background-primary-dark mod-right-split-background-primary-dark mod-root-split-background-primary-dark background-underlying-default-dark activated-file-default-dark inline-title-color-default h1-color-default h2-color-default h3-color-default h4-color-default h5-color-default h6-color-default table-width-default codeblock-style-customize callout-style-customize DB-table-bg-color-default Projects-bg-color-default vl-ground-dotted vl-tight-headings vl-head-letters vl-sec-eight vl-menu-same vl-glow-soft is-focused",
+    "bodyStyle": "--zoom-factor: 1; --accent-h: 151; --accent-s: 68%; --accent-l: 66%; --text-on-accent: var(--text-on-accent-inverted); --font-text-size: 15px; --indent-size: 4;",
+    "styleSettings": "body.css-settings-manager { --vl-text-px: 15px; --file-line-width: 700px; } body.theme-light.css-settings-manager { } body.theme-dark.css-settings-manager { }",
+    "live": {
+      "eyes": [
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        }
+      ],
+      "checkboxes": [
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        }
+      ],
+      "viewWidth": 773
+    }
+  },
+  "daily-reading": {
+    "captured": "2026-12-05",
+    "obsidian": "1.15.1",
+    "mode": "preview",
+    "htmlStyle": "font-size: calc(15px * var(--preferred-text-scale, 1));",
+    "bodyClass": "theme-light mod-windows is-frameless is-maximized obsidian-app styled-scrollbars is-floating-nav auto-full-screen show-ribbon show-view-header folder-notes-plugin hide-folder-note folder-note-underline folder-note-underline-path fn-whitespace-stop-collapsing fn-ignore-attachment-folder version-1-7-2 css-settings-manager new-tab-btn-default new-tab-image-default canvas-card-menu-center theme-light-background-default mod-left-split-background-primary-light mod-right-split-background-primary-light mod-root-split-background-primary-light background-underlying-default-light activated-file-default-light theme-dark-background-default mod-left-split-background-primary-dark mod-right-split-background-primary-dark mod-root-split-background-primary-dark background-underlying-default-dark activated-file-default-dark inline-title-color-default h1-color-default h2-color-default h3-color-default h4-color-default h5-color-default h6-color-default table-width-default codeblock-style-customize callout-style-customize DB-table-bg-color-default Projects-bg-color-default vl-ground-dotted vl-tight-headings vl-head-letters vl-sec-eight vl-menu-same vl-glow-soft is-focused",
+    "bodyStyle": "--zoom-factor: 1; --accent-h: 151; --accent-s: 68%; --accent-l: 66%; --text-on-accent: var(--text-on-accent-inverted); --font-text-size: 15px; --indent-size: 4;",
+    "styleSettings": "body.css-settings-manager { --vl-text-px: 15px; --file-line-width: 700px; } body.theme-light.css-settings-manager { } body.theme-dark.css-settings-manager { }",
+    "live": {
+      "eyes": [
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        }
+      ],
+      "checkboxes": [
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        }
+      ],
+      "viewWidth": 773
+    }
+  },
+  "deck": {
+    "captured": "2026-12-05",
+    "obsidian": "1.15.1",
+    "mode": "preview",
+    "htmlStyle": "font-size: calc(15px * var(--preferred-text-scale, 1));",
+    "bodyClass": "theme-light mod-windows is-frameless is-maximized obsidian-app styled-scrollbars is-floating-nav auto-full-screen show-ribbon show-view-header folder-notes-plugin hide-folder-note folder-note-underline folder-note-underline-path fn-whitespace-stop-collapsing fn-ignore-attachment-folder version-1-7-2 css-settings-manager new-tab-btn-default new-tab-image-default canvas-card-menu-center theme-light-background-default mod-left-split-background-primary-light mod-right-split-background-primary-light mod-root-split-background-primary-light background-underlying-default-light activated-file-default-light theme-dark-background-default mod-left-split-background-primary-dark mod-right-split-background-primary-dark mod-root-split-background-primary-dark background-underlying-default-dark activated-file-default-dark inline-title-color-default h1-color-default h2-color-default h3-color-default h4-color-default h5-color-default h6-color-default table-width-default codeblock-style-customize callout-style-customize DB-table-bg-color-default Projects-bg-color-default vl-ground-dotted vl-tight-headings vl-head-letters vl-sec-eight vl-menu-same vl-glow-soft is-focused",
+    "bodyStyle": "--zoom-factor: 1; --accent-h: 151; --accent-s: 68%; --accent-l: 66%; --text-on-accent: var(--text-on-accent-inverted); --font-text-size: 15px; --indent-size: 4;",
+    "styleSettings": "body.css-settings-manager { --vl-text-px: 15px; --file-line-width: 700px; } body.theme-light.css-settings-manager { } body.theme-dark.css-settings-manager { }",
+    "live": {
+      "eyes": [
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "0.55"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        }
+      ],
+      "checkboxes": [
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        }
+      ],
+      "viewWidth": 773
+    }
+  },
+  "home": {
+    "captured": "2026-12-05",
+    "obsidian": "1.15.1",
+    "mode": "preview",
+    "htmlStyle": "font-size: calc(15px * var(--preferred-text-scale, 1));",
+    "bodyClass": "theme-light mod-windows is-frameless is-maximized obsidian-app styled-scrollbars is-floating-nav auto-full-screen show-ribbon show-view-header folder-notes-plugin hide-folder-note folder-note-underline folder-note-underline-path fn-whitespace-stop-collapsing fn-ignore-attachment-folder version-1-7-2 css-settings-manager new-tab-btn-default new-tab-image-default canvas-card-menu-center theme-light-background-default mod-left-split-background-primary-light mod-right-split-background-primary-light mod-root-split-background-primary-light background-underlying-default-light activated-file-default-light theme-dark-background-default mod-left-split-background-primary-dark mod-right-split-background-primary-dark mod-root-split-background-primary-dark background-underlying-default-dark activated-file-default-dark inline-title-color-default h1-color-default h2-color-default h3-color-default h4-color-default h5-color-default h6-color-default table-width-default codeblock-style-customize callout-style-customize DB-table-bg-color-default Projects-bg-color-default vl-ground-dotted vl-tight-headings vl-head-letters vl-sec-eight vl-menu-same vl-glow-soft is-focused",
+    "bodyStyle": "--zoom-factor: 1; --accent-h: 151; --accent-s: 68%; --accent-l: 66%; --text-on-accent: var(--text-on-accent-inverted); --font-text-size: 15px; --indent-size: 4;",
+    "styleSettings": "body.css-settings-manager { --vl-text-px: 15px; --file-line-width: 700px; } body.theme-light.css-settings-manager { } body.theme-dark.css-settings-manager { }",
+    "live": {
+      "eyes": [
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 13,
+          "h": 13,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        }
+      ],
+      "checkboxes": [
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        {
+          "w": 16,
+          "h": 16,
+          "display": "inline-block",
+          "visibility": "visible",
+          "opacity": "1"
+        }
+      ],
+      "viewWidth": 773
+    }
+  }
+}
