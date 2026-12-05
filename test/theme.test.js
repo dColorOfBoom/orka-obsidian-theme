@@ -46,3 +46,10 @@ test('phone and iPad: the ORKA pane and the to-do popover are styled (ORKA Helpe
   for (const selector of ['.orka-side-section', '.orka-jump .orka-jump-item', '.orka-pop .orka-pop-action']) assert.ok(css.includes(selector), selector);
   assert.match(css, /\.orka-cal-grid \{ grid-template-columns: repeat\(7, minmax\(0, 1fr\)\); \}/); // the calendar fits a narrow pane
 });
+
+test('the Background eye keeps its size wherever it sits (a 0 font-size made em sizes collapse to nothing)', () => {
+  const eye = css.match(/a\.internal-link\[data-href\^="Background#\^"\] \{[^}]*\}/)[0];
+  assert.match(eye, /width: 13px !important/);
+  assert.match(eye, /height: 13px !important/);
+  assert.match(css, /> a\.internal-link\[data-href\^="Background#\^"\]:nth-last-child\(1 of :not\(ul, ol\)\) \{ top: 0\.35rem !important/);
+});

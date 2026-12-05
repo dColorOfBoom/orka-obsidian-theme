@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.7 (December 2026)
+- The Background eye shows in reading view again, in the right-hand column of a note's to-dos (an older sizing rule had shrunk it to nothing; Home's lists weren't affected).
+- New releases carry their CHANGELOG section as their description.
+
 ## 1.3.6 (December 2026)
 - Phone and iPad: no black bars or flicker when pulling past the top; the iPad card starts below the status bar; nothing pushes a phone page wider than the screen (tables scroll inside themselves); the calendar fits a narrow pane.
 - Standing policy in editing mode keeps its label tab inside the box.
