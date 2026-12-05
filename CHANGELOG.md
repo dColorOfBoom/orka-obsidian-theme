@@ -1,13 +1,12 @@
 # Changelog
 
 ## 1.3.7 (December 2026)
-- The Background eye shows in reading view again, in the right-hand column of a note's to-dos (an older sizing rule had shrunk it to nothing; Home's lists weren't affected).
-- New releases carry their CHANGELOG section as their description.
+- The Background eye shows again in reading view inside notes.
 
 ## 1.3.6 (December 2026)
-- Phone and iPad: no black bars or flicker when pulling past the top; the iPad card starts below the status bar; nothing pushes a phone page wider than the screen (tables scroll inside themselves); the calendar fits a narrow pane.
-- Standing policy in editing mode keeps its label tab inside the box.
-- Styles for ORKA Helper 1.4.0: the ORKA pane, Jump to and the to-do popover.
+- Phone and iPad: no black bars when pulling down; the iPad page clears the status bar; wide tables scroll instead of widening the page; the calendar fits a narrow pane.
+- The policy callout's label tab stays inside the box in editing view.
+- Styles for ORKA Helper 1.4.0.
 
 ## 1.3.5 (December 2026)
 - Menu rules now name only the starter's own folders.
