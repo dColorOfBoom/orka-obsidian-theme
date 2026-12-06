@@ -5,7 +5,7 @@ cssclasses: [home]
 
 ```orka-buttons
 capture: 00 Inbox/00 Inbox.md#Unsorted
-Start today = daily-notes
+Start today = orka-helper:start-today
 ```
 
 > [!desk]

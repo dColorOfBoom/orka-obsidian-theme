@@ -108,7 +108,7 @@ Home is a plain note with `cssclasses: [home]`. Start from [`starter/Home.md`](s
 ````markdown
 ```orka-buttons
 capture: 00 Inbox/00 Inbox.md#Unsorted
-Start today = daily-notes
+Start today = orka-helper:start-today
 ```
 ````
 
