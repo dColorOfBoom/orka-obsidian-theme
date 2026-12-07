@@ -11080,8 +11080,9 @@ body:is(.vl-ground-squared, .vl-ground-ruled, .vl-ground-plain) .view-content.da
 @media (hover: hover) and (pointer: fine) { .gazette .dataview.table-view-table td a:hover { color: var(--vl-blue); } }
 .gazette p > strong:first-child { font-family: var(--vl-serif); }
 
-/* Pictures in newsprint at night: the drawings flip so their ink reads */
-body.theme-dark :is(.gazette, .clipping) img[src*=".svg"] { filter: invert(0.88) hue-rotate(180deg); }
+/* Pictures in newsprint at night: loose line drawings flip so their ink reads.
+   Covers kept in a "reading-room" folder carry their own frame and tones, so they stay as drawn. */
+body.theme-dark :is(.gazette, .clipping) img[src*=".svg"]:not([src*="/reading-room/"]) { filter: invert(0.88) hue-rotate(180deg); }
 
 /* ---------- A clipping: picture on top, a drop cap, the source at the foot ---------- */
 :is(.clipping.markdown-rendered h1, .markdown-source-view.mod-cm6.clipping .HyperMD-header-1) { font-family: var(--vl-serif) !important; font-weight: 800; }

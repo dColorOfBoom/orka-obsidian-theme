@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.3.9 (December 2026)
+- Newspaper pages at night: SVG pictures kept in a folder named `reading-room` stay as drawn. Line drawings kept anywhere else still flip so their ink reads.
+
 ## 1.3.8 (December 2026)
 - Old coloured-dot rules removed; the eye now has the to-do's right column to itself. No visible change.
 - A few duplicate rules merged (the policy callout, Home's buttons, the desk panels). No visible change.

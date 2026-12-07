@@ -130,6 +130,7 @@ Start today = orka-helper:start-today
 | `> [!folder]- Name` | Drop-down folder row |
 | Any callout with `-` after the bracket | Starts folded, shown as a pill |
 | `cssclasses: [home]` / `[index]` / `[gazette]` / `[clipping]` | Home layout / index cards / newspaper front page / a short saved piece |
+| An SVG picture in a folder named `reading-room` | Stays as drawn at night on newspaper and clipping pages; SVG line drawings kept elsewhere flip so their ink reads |
 
 Task marks: `[/]` half done, `[-]` skipped, `[>]` moved on, `[!]` important, `[?]` question.
 
