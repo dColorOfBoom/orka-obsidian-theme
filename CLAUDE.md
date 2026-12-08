@@ -27,5 +27,6 @@ Fixtures keep their Obsidian version; `app.css` is fetched for that version. Re-
 - A feature that replaces an old one removes the old one's rules in the same change. (The coloured-dot rules stayed after the eye replaced the dots, and collapsed the eye: the 1.3.7 bug.)
 - Clean-ups prove they change nothing: `npm run same-look` before committing.
 - A visual bug gets a rendered check before the fix, so the check is seen failing first.
+- Never write the owner's real name, or a path from the owner's PC, anywhere in this repo (files, commit messages, the run log). Say "the owner" and "the vault".
 - Comments are plain English, short sentences, no jargon.
 - Never claim a test passed without running it.
