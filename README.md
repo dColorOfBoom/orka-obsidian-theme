@@ -72,10 +72,8 @@ That's the whole look. For the home page in the picture, add the free [ORKA Help
 | You want | You need |
 |---|---|
 | The whole look | **ORKA** only |
-| The to-do menu, Home's button and inbox box, the calendar, focus timer and progress rings | [ORKA Helper](https://github.com/dColorOfBoom/orka-helper) ([open in Obsidian](obsidian://show-plugin?id=orka-helper)) |
+| The to-do menu, Home's button and inbox box, the calendar, focus timer and progress rings, your own colours, width and text size, folder colours, clicking a folder to open its index page | [ORKA Helper](https://github.com/dColorOfBoom/orka-helper) ([open in Obsidian](obsidian://show-plugin?id=orka-helper)) |
 | Home lists that fill themselves | [Dataview](https://github.com/blacksmithgu/obsidian-dataview) |
-| Your own colours, width or text size | [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) |
-| Click a folder's name to open its index note | [Folder Notes](https://github.com/LostPaul/obsidian-folder-notes) |
 
 Without ORKA Helper, task marks still show; you type `[/]`, `[-]` and so on yourself. Section letters can miscount far down a long note.
 
@@ -139,8 +137,8 @@ Task marks: `[/]` half done, `[-]` skipped, `[>]` moved on, `[!]` important, `[?
 <details>
 <summary><b>Make it yours</b></summary>
 
-- **Folders.** Menu icons and colours follow these names: `00 Inbox`, `10 Today`, `20 Projects`, `30 Me`, `40 People`, `50 Shelf`, `99 Archive`. For other names, search `theme.css` for `data-path`.
-- **Colours and sizes.** Style Settings: page width, text size and weight, heading spacing, bar and section colours, night glow.
+- **Folders.** The starter folders (`00 Inbox`, `10 Today`, `20 Projects`, `30 Me`, `40 People`, `50 Shelf`, `99 Archive`) come with icons and colours. Any other folder: right-click it, Colour, and pick one (needs ORKA Helper).
+- **Colours and sizes.** Settings → ORKA Helper: page ground, width, text size and weight, heading spacing, section look, bar colours, side panels, night glow. No Style Settings needed.
 - **Reading font.** Settings → Appearance → Text font. ORKA carries Lexend (default) and Spectral (type `VL Spectral`).
 
 </details>

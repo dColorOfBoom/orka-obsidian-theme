@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.0 (December 2026)
+- About a fifth smaller and quicker to load, most noticeable on the phone: Border's options that ORKA never shows are gone (474 selectors, 220 whole rules). The look is unchanged (checked on every fixture, light and dark, computer and phone).
+- No more Style Settings. ORKA's settings now live in ORKA Helper (Settings → ORKA Helper). The theme alone still draws ORKA's default look.
+- Bases tables and cards in ORKA's look: small blue group labels, paper cards with a soft lift. In a note, a Base's Sort / Group / Filter bar waits until you point at it.
+- A thin gold edge beside the text while you edit, so editing and reading never look alike. It can be turned off in ORKA Helper.
+- Notebook Navigator, if you use it, picks up ORKA's colours.
+
 ## 1.3.9 (December 2026)
 - Newspaper pages at night: SVG pictures kept in a folder named `reading-room` stay as drawn. Line drawings kept anywhere else still flip so their ink reads.
 

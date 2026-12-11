@@ -5,7 +5,7 @@ The theme half of ORKA (sibling repo: `dColorOfBoom/orka-helper`, the plugin). B
 The run log lives in the helper repo: start every run by reading its `CLAUDE.md` and the top Run entry in its `docs/HANDOFF.md`, and end every run with a dated Run entry there. Releasing steps are in the helper's `CLAUDE.md` too.
 
 ## Layout
-- `theme.css`: the whole theme. The Border theme (MIT) comes first, unchanged, then the ORKA layer from `vl-fonts.css` on. Only the ORKA layer is ours to change.
+- `theme.css`: the whole theme. The Border theme (MIT) comes first, then the ORKA layer from `vl-fonts.css` on. Border is trimmed: its Style Settings are frozen at their defaults (rules for options ORKA never shows are gone; a default option's class became `:not(.orka-x)`, same weight). There are no `@settings` blocks: ORKA's settings live in ORKA Helper, which puts the `vl-*` classes on the body. Change Border's part only to trim it further, and prove it with `npm run same-look`.
 - `manifest.json`, `CHANGELOG.md`: a push to `main` that changes the version publishes a release (`.github/workflows/release.yml`).
 - `starter/`, `SETUP.md`: starter notes and the paste-into-Claude setup prompt.
 - `test/theme.test.js`: checks on the CSS text.
